@@ -1,41 +1,50 @@
-0:00 – 0:19 · Inicio
-Este es el Sistema de Inducción y Capacitación RRHH. El personal de Recursos Humanos inicia sesión con su cuenta. Desde el menú, cada colaborador ve sus evaluaciones, capacitaciones, plazas disponibles, su onboarding y su ficha.
+| 0:00 – 0:03 | Título del acto 1 | Primero, el sistema desde el punto de vista de Recursos Humanos. |
 
-0:19 – 0:45 · Programas de evaluación
-En programas de evaluación, Recursos Humanos administra las inducciones, los cursos y las pruebas de postulación. Cada programa muestra su avance y sus asignados. En el editor se arman las secciones, el material de apoyo y los exámenes, con nota mínima y número de intentos.
+| 0:03 – 0:22 | Inicio de sesión y menú | El personal de Recursos Humanos inicia sesión con su cuenta. Desde el menú, cada colaborador ve sus evaluaciones, capacitaciones, plazas disponibles, su onboarding y su ficha. |
 
-0:45 – 0:59 · Recursos y capacitaciones externas
-El centro de recursos guarda los archivos para reutilizarlos en varios programas. Aquí también se registran las capacitaciones externas con su constancia.
+| 0:22 – 0:48 | Programas de evaluación y editor | Recursos Humanos administra las inducciones, los cursos y las pruebas de postulación. En el editor se arman las secciones, el material de apoyo y los exámenes, con nota mínima y número de intentos. |
 
-0:59 – 1:32 · Asignación y revisión
-Las evaluaciones se asignan por empleado, por grupo o a postulantes, con fecha límite. Así cada inducción deja evidencia. Luego, Recursos Humanos revisa los intentos, las notas y las respuestas de cada persona.
+| 0:48 – 1:02 | Centro de recursos y capacitaciones externas | El centro de recursos guarda los archivos para reutilizarlos en varios programas. Aquí también se registran las capacitaciones externas con su constancia. |
 
-1:32 – 2:04 · Profesores y solicitudes
-Recursos Humanos puede nombrar profesores y darles permisos temporales sobre los programas. Las solicitudes de capacitación llegan con su justificación y se aprueban o rechazan desde aquí.
+| 1:02 – 1:35 | Asignación y revisión de evaluaciones | Las evaluaciones se asignan por empleado, por grupo o a postulantes, con fecha límite. Así cada inducción deja evidencia. Luego, Recursos Humanos revisa los intentos, las notas y las respuestas. |
 
-2:04 – 2:40 · Compromisos y control
-Cuando la empresa paga una capacitación, se genera el acuerdo de compromiso del colaborador. En el control de capacitaciones, cada área registra su detección de necesidades, o DNC, y el calendario muestra lo programado.
+| 1:35 – 2:07 | Profesores y solicitudes de capacitación | Recursos Humanos nombra profesores con permisos temporales. Las solicitudes de capacitación llegan con su justificación y se aprueban o rechazan desde aquí. |
 
-2:40 – 2:53 · Reportería de capacitación
-La reportería resume el cumplimiento, los costos y la eficacia de las capacitaciones, sin armar matrices a mano.
+| 2:07 – 2:43 | Compromisos, control y calendario | Cuando la empresa paga una capacitación, se genera el acuerdo de compromiso. En el control de capacitaciones, cada área registra su detección de necesidades (DNC) y el calendario muestra lo programado. |
 
-2:53 – 3:28 · Portal público
-Pasamos al reclutamiento. Recursos Humanos publica vacantes de empleo, prácticas y pasantías. Estas aparecen en el portal público, donde cualquier persona puede postularse en línea o enviar su solicitud de práctica. Al enviarla, recibe un código para dar seguimiento.
+| 2:43 – 2:56 | Reportería de capacitación | La reportería resume el cumplimiento, los costos y la eficacia de las capacitaciones, sin armar matrices a mano. |
 
-3:28 – 4:20 · Proceso del candidato
-Todas las postulaciones llegan al módulo de reclutamiento. En el detalle del candidato, Recursos Humanos lo avanza por cada etapa: revisión, preselección, entrevista, oferta y contratación. Del otro lado, el postulante consulta su estado con su código. Al ser contratado, se le solicitan sus documentos y él los ve en el portal.
+| 2:56 – 3:31 | Portal público | Recursos Humanos publica vacantes de empleo, prácticas y pasantías. En el portal público, cualquier persona se postula en línea y recibe un código para dar seguimiento. |
 
-4:20 – 4:56 · Entrevistas y solicitudes de empleo
-En entrevistas, Recursos Humanos llena la ficha de evaluación con puntaje y recomendación, y queda el historial de cada candidato. También se reciben las solicitudes de empleo completas.
+| 3:31 – 4:23 | Proceso del candidato | Las postulaciones llegan al módulo de reclutamiento. Recursos Humanos avanza al candidato por cada etapa, hasta la contratación. El postulante consulta su estado con su código y ve en el portal los documentos que le piden. |
 
-4:56 – 5:41 · Pasantías y prácticas
-Para pasantías y prácticas, Recursos Humanos revisa los documentos del estudiante, como el CV, la carta de la universidad y el historial académico. El estudiante ve en el portal qué le falta, y cada documento se aprueba o se devuelve.
+| 4:23 – 4:59 | Entrevistas y solicitudes de empleo | Recursos Humanos llena la ficha de evaluación de cada entrevista con puntaje y recomendación. También se reciben las solicitudes de empleo completas. |
 
-5:41 – 6:26 · Banco de CV y reportería
-El banco de CV permite buscar perfiles por carrera, experiencia y ubicación. Las postulaciones muestran su origen y estado, y las entrevistas, el resultado de cada filtro. La reportería de reclutamiento reúne plazas, expedientes e indicadores para tomar decisiones.
+| 4:59 – 5:44 | Pasantías y prácticas | Recursos Humanos revisa los documentos del estudiante. El estudiante ve en el portal qué le falta, y cada documento se aprueba o se devuelve. |
 
-6:26 – 6:55 · Certificaciones
-Por último, certificaciones, el módulo que desarrollé desde cero. Cada área tiene su plan con tareas y avance. Recursos Humanos aprueba las solicitudes y mide la eficacia a los 30, 60 y 90 días, con su cronograma.
+| 5:44 – 6:29 | Banco de CV y reportería de reclutamiento | El banco de CV busca perfiles por carrera, experiencia y ubicación. La reportería de reclutamiento reúne plazas, expedientes e indicadores. |
 
-6:55 – 7:00 · Cierre
-Así, todo el ciclo del colaborador queda en una sola plataforma.
+| 6:29 – 7:03 | Certificaciones | Certificaciones, el módulo que desarrollé desde cero: plan por área, aprobación de solicitudes y evaluación de eficacia a los 30, 60 y 90 días. |
+
+
+
+\## Acto 2 · Por dentro
+
+
+
+| Tiempo | Lo que se ve | Lo que se dice |
+
+|---|---|---|
+
+| 7:03 – 7:06 | Título del acto 2 | Ahora, cómo está construido el sistema por dentro. |
+
+| 7:06 – 7:16 | GitHub Actions: ejecuciones del pipeline, ramas y commits | Código y entrega continua: el código está en GitHub, con una rama por módulo. Cada push dispara el pipeline en GitHub Actions, que ya suma más de 500 ejecuciones. |
+
+| 7:16 – 7:20 | Terminal con la bitácora del servidor NestJS | Operación: el servidor registra en su bitácora cada inicio de sesión, cada sesión creada y cada petición a la API, con su tiempo de respuesta. |
+
+| 7:20 – 7:25 | Intento de inicio de sesión rechazado (401) | Seguridad: un intento con credenciales inválidas es rechazado con un error 401 y queda registrado. |
+
+| 7:25 – 7:34 | Petición a la API rechazada por validación (400) | Integración y API: la API valida cada petición; una DNC enviada sin necesidades se rechaza con un error 400 y queda en la bitácora de errores. |
+
+
+
