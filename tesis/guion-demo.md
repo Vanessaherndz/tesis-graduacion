@@ -1,10 +1,6 @@
-\## Acto 1 · Así lo usa tu cliente
+<<## Acto 1 · Así lo usa tu cliente>>
 
 
-
-| Tiempo | Se ve | Digo |
-
-|---|---|---|
 
 | 0:00 – 0:20 | Título del acto 1, inicio de sesión y menú | Primero, el sistema desde el punto de vista de Recursos Humanos. El personal inicia sesión con su cuenta y, desde el menú, cada colaborador ve sus evaluaciones, capacitaciones, plazas, su onboarding y su ficha. |
 
@@ -34,13 +30,9 @@
 
 
 
-\## Acto 2 · Por dentro
+<<## Acto 2 · Por dentro>>
 
 
-
-| Tiempo | Se ve | Digo |
-
-|---|---|---|
 
 | 6:33 – 6:44 | Título del acto 2 y GitHub Actions con ramas y commits | Ahora, cómo está construido por dentro. El código está en GitHub, con una rama por módulo, y cada push dispara el pipeline en GitHub Actions, con más de 500 ejecuciones. |
 
