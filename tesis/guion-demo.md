@@ -25,13 +25,14 @@ Duración: 6:59 · Sin audio, con subtítulos
 
 | Tiempo | Se ve | Digo |
 |---|---|---|
-| 5:11 – 5:33 | Título del acto 2 y diagrama de arquitectura | Ahora, cómo está construido por dentro. Esta es la arquitectura: la aplicación web, el portal público y la API en NestJS corren en contenedores Docker en el servidor de la empresa, con PostgreSQL, Nextcloud para archivos y respaldos diarios y antes de cada despliegue. |
-| 5:33 – 5:42 | Ramas del repositorio en GitHub Desktop | El código está en un repositorio de GitHub con una rama por módulo, y cada rama se integra a main con merge cuando está lista. |
-| 5:42 – 5:51 | Ejecuciones del pipeline en GitHub Actions | Integración y entrega continua: cada push a GitHub dispara automáticamente el pipeline en GitHub Actions, que ya suma más de 500 ejecuciones en verde. |
-| 5:51 – 6:01 | Pruebas automáticas corriendo en la terminal | Las pruebas automáticas corren con Jest e incluyen los permisos por rol, el límite de intentos de inicio de sesión y las rutas seguras de archivos. |
-| 6:01 – 6:12 | Resumen de las pruebas: 1,135 aprobadas | El resultado: 144 suites y 1,135 pruebas aprobadas, así que cada cambio se valida antes de llegar a producción. |
-| 6:12 – 6:23 | Inicio de sesión rechazado por credenciales incorrectas | Seguridad ante fuerza bruta: las credenciales incorrectas se rechazan y, al tercer intento fallido, el sistema bloquea el acceso a esa cuenta. |
-| 6:23 – 6:31 | Bitácora del servidor con el rechazo 401 | La bitácora del servidor registra cada inicio de sesión, cada petición a la API y cada intento rechazado con su error 401, para el monitoreo. |
-| 6:31 – 6:39 | Petición a la API rechazada por validación (400) | La API valida cada petición: una DNC enviada sin necesidades se rechaza con un error 400 y queda en la bitácora de errores. |
-| 6:39 – 6:51 | Portal público en su dominio, con «Aplicar con LinkedIn» | Integración y APIs: el portal público corre en su propio dominio y se conecta con LinkedIn para que el postulante traiga su nombre y correo. |
+| 5:11 – 5:29 | Título del acto 2 y diagrama de arquitectura | Ahora, cómo está construido por dentro. Esta es la arquitectura: la aplicación web, el portal público y la API en NestJS corren en contenedores Docker en el servidor de la empresa, con PostgreSQL, Nextcloud para archivos y respaldos diarios y antes de cada despliegue. |
+| 5:29 – 5:37 | Ramas del repositorio en GitHub Desktop | El código está en un repositorio de GitHub con una rama por módulo, y cada rama se integra a main con merge cuando está lista. |
+| 5:37 – 5:45 | Ejecuciones del pipeline en GitHub Actions | Integración y entrega continua: cada push a GitHub dispara automáticamente el pipeline en GitHub Actions, que ya suma más de 500 ejecuciones en verde. |
+| 5:45 – 5:55 | Pruebas automáticas corriendo en la terminal | Las pruebas automáticas corren con Jest e incluyen los permisos por rol, el límite de intentos de inicio de sesión y las rutas seguras de archivos. |
+| 5:55 – 6:04 | Resumen de las pruebas: 1,135 aprobadas | El resultado: 144 suites y 1,135 pruebas aprobadas, así que cada cambio se valida antes de llegar a producción. |
+| 6:04 – 6:15 | Inicio de sesión rechazado por credenciales incorrectas | Seguridad ante fuerza bruta: las credenciales incorrectas se rechazan y, al tercer intento fallido, el sistema bloquea el acceso a esa cuenta. |
+| 6:15 – 6:25 | Headers de seguridad de la API en las herramientas del navegador | Estos son los headers de seguridad de la API: X-RateLimit limita a 60 peticiones por minuto, CORS controla qué sitios pueden consultarla y todo pasa por Cloudflare. |
+| 6:25 – 6:33 | Bitácora del servidor con el rechazo 401 | La bitácora del servidor registra cada inicio de sesión, cada petición a la API y cada intento rechazado con su error 401, para el monitoreo. |
+| 6:33 – 6:41 | Petición a la API rechazada por validación (400) | La API valida cada petición: una DNC enviada sin necesidades se rechaza con un error 400 y queda en la bitácora de errores. |
+| 6:41 – 6:51 | Portal público en su dominio, con «Aplicar con LinkedIn» | Integración y APIs: el portal público corre en su propio dominio y se conecta con LinkedIn para que el postulante traiga su nombre y correo. |
 | 6:51 – 6:59 | Consulta con un código de seguimiento inválido | La API responde sin exponer datos: con un código de seguimiento inválido, el portal no muestra ninguna información del postulante. |
